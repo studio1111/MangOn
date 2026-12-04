@@ -44,6 +44,9 @@ artifact با نام `mangon-release-bundle` و شناسهٔ `13870578289` از 
 
 ## توسعه و معماری
 
+- [گزارش جست‌وجوی منابع فارسی و وضعیت نامزدهای جدید](docs/source-research-2026-11-10.md)
+- [طرح و برنامهٔ گسترش منابع](docs/superpowers/specs/2026-11-10-persian-source-expansion-design.md) · [برنامهٔ اجرا](docs/superpowers/plans/2026-11-10-persian-source-expansion.md)
+
 - [معماری افزونه‌های Keiyoushi و سازوکار KSP/Gradle](docs/keiyoushi-architecture.md)
 - Toolchain اعتبارسنجی‌شده: Keiyoushi `d0478bb62bbc485753d2830102aef4e1b87cb336`، Gradle 9.9.0 و Android Gradle Plugin 9.5.1.
 - [ممیزی منابع و وضعیت دسترسی فصل‌ها](docs/source-audit.md)
